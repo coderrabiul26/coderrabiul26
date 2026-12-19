@@ -1,5 +1,5 @@
 
-![Profile Banner](./Github_Banner.png)
+![Profile Banner](./github_Banner2.jpg)
 <h1 align="center">Hi 👋, I'm Md Rabiul Islam</h1>
 <h3 align="center">A passionate frontend developer from Bangladesh</h3>
 
